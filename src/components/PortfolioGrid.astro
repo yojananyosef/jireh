@@ -1,0 +1,59 @@
+---
+import { ExternalLink, TrendingUp, Target } from 'lucide-astro';
+
+const projects = [
+  {
+    title: "PulidosYa",
+    category: "Landing de Alta Conversión",
+    description: "Optimizamos el embudo de ventas para servicios de restauración de pisos, logrando un incremento del 300% en leads calificados.",
+    metrics: ["Carga en 0.8s", "+300% ROI Ads", "100/100 Mobile"],
+    link: "https://pulidosya.com",
+    color: "bg-blue-600"
+  },
+  {
+    title: "Kekiiwua Digital",
+    category: "Ecosistema Estratégico",
+    description: "Plataforma de servicios digitales diseñada para transformar tráfico frío de TikTok en clientes recurrentes.",
+    metrics: ["Conversion-First Copy", "Zero Latency", "SEO Optimized"],
+    link: "https://kekiiwua.com",
+    color: "bg-violet-600"
+  }
+];
+---
+
+<div class="grid md:grid-cols-2 gap-8">
+  {projects.map((project) => (
+    <div class="group relative bg-zinc-900 rounded-3xl overflow-hidden border border-zinc-800 transition-all hover:border-violet-500/50">
+      <div class="p-8">
+        <div class="flex justify-between items-start mb-6">
+          <div class={`w-12 h-12 rounded-xl ${project.color} flex items-center justify-center text-white`}>
+            <Target size={24} />
+          </div>
+          <a href={project.link} target="_blank" class="text-zinc-500 hover:text-white transition-colors">
+            <ExternalLink size={20} />
+          </a>
+        </div>
+        
+        <h3 class="text-2xl font-bold text-white mb-2">{project.title}</h3>
+        <p class="text-violet-400 text-sm font-semibold mb-4 uppercase tracking-wider">{project.category}</p>
+        <p class="text-zinc-400 mb-8 leading-relaxed">
+          {project.description}
+        </p>
+        
+        <div class="space-y-3">
+          {project.metrics.map((metric) => (
+            <div class="flex items-center gap-3 text-sm text-zinc-300">
+              <div class="w-1.5 h-1.5 rounded-full bg-violet-500"></div>
+              {metric}
+            </div>
+          ))}
+        </div>
+      </div>
+      
+      <!-- Decorative element -->
+      <div class="absolute bottom-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+        <TrendingUp size={120} class="text-white" />
+      </div>
+    </div>
+  ))}
+</div>

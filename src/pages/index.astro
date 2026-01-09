@@ -1,0 +1,314 @@
+---
+import Layout from '../layouts/Layout.astro';
+import SpeedMeter from '../components/SpeedMeter.astro';
+import PortfolioGrid from '../components/PortfolioGrid.astro';
+import ConsultancyForm from '../components/ConsultancyForm.astro';
+import { 
+  Zap, 
+  ShieldCheck, 
+  BarChart3, 
+  Smartphone, 
+  BrainCircuit, 
+  Lock, 
+  Rocket, 
+  Clock,
+  ArrowDown
+} from 'lucide-astro';
+---
+
+<Layout title="Jireh Solutions | Máquinas de Conversión Web">
+	<main>
+		<!-- Hero Section -->
+		<section class="relative min-h-screen flex items-center justify-center pt-20 pb-32 px-4 overflow-hidden">
+			<div class="absolute inset-0 -z-10">
+				<div class="absolute top-0 left-1/4 w-96 h-96 bg-violet-500/10 rounded-full blur-[120px]"></div>
+				<div class="absolute bottom-0 right-1/4 w-96 h-96 bg-blue-500/10 rounded-full blur-[120px]"></div>
+			</div>
+
+			<div class="max-w-5xl mx-auto text-center">
+				<div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-zinc-100 border border-zinc-200 text-zinc-600 text-sm font-bold mb-8 animate-fade-in">
+					<span class="relative flex h-2 w-2">
+						<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+						<span class="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span>
+					</span>
+					AUDITORÍAS DISPONIBLES PARA ENERO 2026
+				</div>
+				
+				<h1 class="text-5xl md:text-7xl font-extrabold tracking-tight mb-8 leading-[1.1]">
+					Tu web actual está <span class="text-zinc-400 line-through decoration-red-500 decoration-4">matando</span> tus ventas. 
+					<br />
+					<span class="bg-clip-text text-transparent bg-gradient-to-r from-violet-600 to-blue-600">Es hora de instalar una máquina de conversión.</span>
+				</h1>
+				
+				<p class="text-xl md:text-2xl text-zinc-600 mb-12 max-w-3xl mx-auto leading-relaxed">
+					Ingeniería web de respuesta directa optimizada para tráfico de redes sociales. 
+					<span class="font-bold text-black">Si tu página no carga en 1 segundo, estás regalando dinero a tu competencia.</span>
+				</p>
+
+				<div class="flex flex-col items-center gap-6">
+					<ConsultancyForm />
+					<a href="#problema" class="flex items-center gap-2 text-zinc-400 hover:text-black transition-colors">
+						<span class="text-sm font-bold uppercase tracking-widest">Saber más</span>
+						<ArrowDown size={16} class="animate-bounce" />
+					</a>
+				</div>
+			</div>
+		</section>
+
+		<!-- Problem Section (Common Enemy) -->
+		<section id="problema" class="py-24 bg-zinc-50 border-y border-zinc-200">
+			<div class="max-w-6xl mx-auto px-4">
+				<div class="grid md:grid-cols-2 gap-16 items-center">
+					<div>
+						<h2 class="text-sm font-bold text-violet-600 uppercase tracking-widest mb-4">El Enemigo Común</h2>
+						<h3 class="text-4xl font-bold mb-6 leading-tight">Por qué las webs de $100 USD te salen caras</h3>
+						<div class="space-y-6">
+							<div class="flex gap-4">
+								<div class="flex-shrink-0 w-10 h-10 rounded-full bg-red-100 flex items-center justify-center text-red-600">
+									<Clock size={20} />
+								</div>
+								<div>
+									<h4 class="font-bold text-lg">Lentitud que espanta</h4>
+									<p class="text-zinc-600">El 53% de los usuarios abandona un sitio móvil que tarda más de 3 segundos en cargar. Las agencias tradicionales usan WordPress pesado que mata tu ROI.</p>
+								</div>
+							</div>
+							<div class="flex gap-4">
+								<div class="flex-shrink-0 w-10 h-10 rounded-full bg-red-100 flex items-center justify-center text-red-600">
+									<BrainCircuit size={20} />
+								</div>
+								<div>
+									<h4 class="font-bold text-lg">Diseño sin psicología</h4>
+									<p class="text-zinc-600">Hacen sitios "bonitos" pero sin estrategia AIDA. Una web sin arquitectura de persuasión es solo un folleto digital costoso.</p>
+								</div>
+							</div>
+							<div class="flex gap-4">
+								<div class="flex-shrink-0 w-10 h-10 rounded-full bg-red-100 flex items-center justify-center text-red-600">
+									<Lock size={20} />
+								</div>
+								<div>
+									<h4 class="font-bold text-lg">Dependencia técnica</h4>
+									<p class="text-zinc-600">Plugins desactualizados y brechas de seguridad. En Jireh entregamos HTML puro, ultra-seguro y sin mantenimiento eterno.</p>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="relative">
+						<SpeedMeter />
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Solution Section (Astro / Technical Differentiation) -->
+		<section class="py-24 bg-white">
+			<div class="max-w-6xl mx-auto px-4 text-center">
+				<h2 class="text-sm font-bold text-violet-600 uppercase tracking-widest mb-4">Nuestra Diferencia Técnica</h2>
+				<h3 class="text-4xl md:text-5xl font-bold mb-16">Eliminamos el Javascript innecesario.<br/><span class="text-zinc-400">Entregamos HTML puro.</span></h3>
+				
+				<div class="grid md:grid-cols-3 gap-8">
+					<div class="p-8 rounded-3xl bg-zinc-50 border border-zinc-100 text-left">
+						<div class="w-12 h-12 bg-violet-600 rounded-xl flex items-center justify-center text-white mb-6">
+							<Zap size={24} />
+						</div>
+						<h4 class="text-xl font-bold mb-4">Astro Engine</h4>
+						<p class="text-zinc-600">Usamos el framework más rápido del mundo. Google y Meta aman nuestras páginas porque vuelan, bajando tus costos por clic.</p>
+					</div>
+					<div class="p-8 rounded-3xl bg-zinc-50 border border-zinc-100 text-left">
+						<div class="w-12 h-12 bg-violet-600 rounded-xl flex items-center justify-center text-white mb-6">
+							<Smartphone size={24} />
+						</div>
+						<h4 class="text-xl font-bold mb-4">Zero Latency Mobile</h4>
+						<p class="text-zinc-600">Optimizamos para scroll fluido en móviles de gama baja. Tu cliente no tiene que esperar a que el sitio "piense".</p>
+					</div>
+					<div class="p-8 rounded-3xl bg-zinc-50 border border-zinc-100 text-left">
+						<div class="w-12 h-12 bg-violet-600 rounded-xl flex items-center justify-center text-white mb-6">
+							<ShieldCheck size={24} />
+						</div>
+						<h4 class="text-xl font-bold mb-4">Conversion-First Copy</h4>
+						<p class="text-zinc-600">No escribimos textos, diseñamos argumentos de venta basados en psicología del consumidor y el modelo AIDA.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Portfolio Section -->
+		<section class="py-24 bg-zinc-950 text-white overflow-hidden">
+			<div class="max-w-6xl mx-auto px-4">
+				<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+					<div class="max-w-2xl">
+						<h2 class="text-sm font-bold text-violet-500 uppercase tracking-widest mb-4">Catálogo de Éxito</h2>
+						<h3 class="text-4xl md:text-5xl font-bold">El cerebro estratégico detrás de marcas rentables</h3>
+					</div>
+					<div class="flex items-center gap-4 text-zinc-400 font-medium">
+						<BarChart3 size={24} class="text-violet-500" />
+						<span>+150% promedio de aumento en conversión</span>
+					</div>
+				</div>
+				
+				<PortfolioGrid />
+			</div>
+		</section>
+
+		<!-- AIDA Mechanism Section -->
+		<section class="py-24 bg-white">
+			<div class="max-w-5xl mx-auto px-4 text-center">
+				<h2 class="text-sm font-bold text-violet-600 uppercase tracking-widest mb-4">El Método Jireh</h2>
+				<h3 class="text-4xl font-bold mb-12">Psicología de Conversión AIDA</h3>
+				
+				<div class="relative">
+					<div class="absolute top-1/2 left-0 w-full h-px bg-zinc-200 -z-10 hidden md:block"></div>
+					<div class="grid md:grid-cols-4 gap-8">
+						{[
+							{ step: 'A', title: 'Atención', desc: 'Hooks visuales y carga instantánea.' },
+							{ step: 'I', title: 'Interés', desc: 'Copy enfocado en el problema real.' },
+							{ step: 'D', title: 'Deseo', desc: 'Prueba social y beneficios técnicos.' },
+							{ step: 'A', title: 'Acción', desc: 'CTAs de baja fricción vía WhatsApp.' }
+						].map((item, index) => (
+							<div class="bg-white p-6 rounded-2xl border border-zinc-100 shadow-sm">
+								<div class="w-12 h-12 rounded-full bg-violet-600 text-white font-bold text-xl flex items-center justify-center mx-auto mb-4">
+									{item.step}
+								</div>
+								<h4 class="font-bold mb-2">{item.title}</h4>
+								<p class="text-sm text-zinc-600">{item.desc}</p>
+							</div>
+						))}
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- FAQ Section -->
+		<section class="py-24 bg-zinc-50 border-t border-zinc-200">
+			<div class="max-w-3xl mx-auto px-4">
+				<h2 class="text-3xl font-bold text-center mb-16">Preguntas Frecuentes (Para Escépticos)</h2>
+				<div class="space-y-6">
+					{[
+						{ q: "¿Por qué Astro y no WordPress?", a: "WordPress carga decenas de scripts innecesarios. Astro elimina el JS que no usas, resultando en sitios que cargan en milisegundos y posicionan mejor en Google." },
+						{ q: "¿En cuánto tiempo tendré mi landing?", a: "Nuestro proceso de ingeniería toma de 7 a 14 días. No hacemos webs en serie, construimos máquinas de venta a medida." },
+						{ q: "¿Realmente importa si carga en 1 o 3 segundos?", a: "Absolutamente. Google penaliza sitios lentos subiendo el costo de tus anuncios, y los usuarios abandonan la página antes de ver tu oferta." }
+					].map(faq => (
+						<div class="bg-white p-6 rounded-2xl border border-zinc-200">
+							<h4 class="font-bold text-lg mb-2">{faq.q}</h4>
+							<p class="text-zinc-600">{faq.a}</p>
+						</div>
+					))}
+				</div>
+			</div>
+		</section>
+
+		<!-- Final CTA / Closing -->
+		<section class="py-32 bg-white relative overflow-hidden">
+			<div class="max-w-4xl mx-auto px-4 text-center">
+				<div class="mb-12">
+					<Rocket size={64} class="mx-auto text-violet-600 mb-6 animate-pulse" />
+					<h2 class="text-4xl md:text-6xl font-extrabold mb-8">¿Listo para dejar de perder dinero con una web mediocre?</h2>
+					<p class="text-xl text-zinc-600 mb-12">
+						Obtén tu auditoría técnica gratuita hoy mismo y descubre por qué tu ecosistema digital no está convirtiendo como debería.
+					</p>
+				</div>
+				
+				<div class="space-y-8">
+					<ConsultancyForm text="Quiero mi Auditoría Gratuita" />
+					
+					<div class="pt-12 border-t border-zinc-100">
+						<p class="text-sm font-bold text-zinc-400 uppercase tracking-widest mb-6">Regalo Exclusivo</p>
+						<div class="inline-flex flex-col md:flex-row items-center gap-6 p-6 bg-zinc-900 rounded-3xl text-left">
+							<div class="w-16 h-16 bg-violet-600 rounded-2xl flex items-center justify-center text-white flex-shrink-0">
+								<ShieldCheck size={32} />
+							</div>
+							<div>
+								<h4 class="text-white font-bold text-lg">Lead Magnet: El Blueprint de la Landing Page Viral</h4>
+								<p class="text-zinc-400 text-sm">Los 7 elementos que toda web debe tener para vender en Instagram (PDF). Solicítalo en tu auditoría.</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<!-- Footer -->
+	<footer class="py-12 border-t border-zinc-100 bg-white">
+		<div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-8">
+			<div class="flex items-center gap-2">
+				<div class="w-8 h-8 bg-black rounded flex items-center justify-center text-white font-bold text-xl">J</div>
+				<span class="font-bold text-xl tracking-tight">Jireh Solutions</span>
+			</div>
+			<p class="text-zinc-500 text-sm">
+				© 2026 Jireh Solutions. Todos los derechos reservados. <br/>
+				Base tecnológica creadora de PulidosYa y Kekiiwua Digital.
+			</p>
+			<div class="flex gap-6">
+				<a href="#" class="text-zinc-400 hover:text-black text-sm font-medium transition-colors">Términos</a>
+				<a href="#" class="text-zinc-400 hover:text-black text-sm font-medium transition-colors">Privacidad</a>
+			</div>
+		</div>
+	</footer>
+
+	<!-- Exit Intent Modal -->
+	<div id="exit-intent-modal" class="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-black/80 backdrop-blur-sm opacity-0 pointer-events-none transition-opacity duration-300">
+		<div class="bg-white rounded-3xl p-8 max-w-lg w-full relative overflow-hidden">
+			<button id="close-modal" class="absolute top-4 right-4 text-zinc-400 hover:text-black">
+				<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+			</button>
+			
+			<div class="text-center">
+				<div class="w-20 h-20 bg-red-100 text-red-600 rounded-full flex items-center justify-center mx-auto mb-6">
+					<Clock size={40} />
+				</div>
+				<h3 class="text-2xl font-bold mb-4">¡Tu web cargó en 4.5 segundos!</h3>
+				<p class="text-zinc-600 mb-8">
+					¿Sabes cuántos clientes perdiste en ese tiempo? <br/>
+					<span class="font-bold text-black text-lg">Aproximadamente el 40% de tu tráfico.</span>
+				</p>
+				
+				<div class="bg-zinc-50 p-6 rounded-2xl mb-8 text-left">
+					<p class="text-sm font-bold text-violet-600 uppercase tracking-widest mb-2">No te vayas con las manos vacías</p>
+					<p class="text-sm text-zinc-600">Descarga el <strong>Blueprint de la Landing Page Viral</strong> y descubre los 7 elementos que te faltan para vender en Instagram.</p>
+				</div>
+
+				<ConsultancyForm text="Quiero mi Blueprint + Auditoría" />
+			</div>
+		</div>
+	</div>
+
+	<!-- Exit Intent Script -->
+	<script>
+		let showedExitIntent = false;
+		const modal = document.getElementById('exit-intent-modal');
+		const closeBtn = document.getElementById('close-modal');
+
+		if (modal && closeBtn) {
+			document.addEventListener('mouseleave', (e) => {
+				if (e.clientY < 0 && !showedExitIntent) {
+					showedExitIntent = true;
+					modal.classList.remove('opacity-0', 'pointer-events-none');
+					modal.classList.add('opacity-100');
+				}
+			});
+
+			closeBtn.addEventListener('click', () => {
+				modal.classList.add('opacity-0', 'pointer-events-none');
+				modal.classList.remove('opacity-100');
+			});
+
+			// Close on backdrop click
+			modal.addEventListener('click', (e) => {
+				if (e.target === modal) {
+					modal.classList.add('opacity-0', 'pointer-events-none');
+					modal.classList.remove('opacity-100');
+				}
+			});
+		}
+	</script>
+</Layout>
+
+<style>
+	@keyframes fade-in {
+		from { opacity: 0; transform: translateY(10px); }
+		to { opacity: 1; transform: translateY(0); }
+	}
+	.animate-fade-in {
+		animation: fade-in 0.8s ease-out forwards;
+	}
+</style>

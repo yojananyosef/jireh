@@ -1,0 +1,100 @@
+---
+import { Zap, AlertTriangle } from 'lucide-astro';
+
+interface Props {
+  jirehSpeed: number;
+  traditionalSpeed: number;
+}
+
+const { jirehSpeed = 98, traditionalSpeed = 42 } = Astro.props;
+---
+
+<div class="bg-zinc-50 border border-zinc-200 rounded-2xl p-8 shadow-sm">
+  <div class="flex flex-col md:flex-row gap-8 items-center justify-around">
+    <!-- Jireh Speed -->
+    <div class="flex flex-col items-center text-center">
+      <div class="relative w-32 h-32 flex items-center justify-center">
+        <svg class="w-full h-full transform -rotate-90">
+          <circle
+            cx="64"
+            cy="64"
+            r="58"
+            stroke="currentColor"
+            stroke-width="8"
+            fill="transparent"
+            class="text-zinc-100"
+          />
+          <circle
+            cx="64"
+            cy="64"
+            r="58"
+            stroke="currentColor"
+            stroke-width="8"
+            fill="transparent"
+            stroke-dasharray="364.4"
+            stroke-dashoffset={364.4 - (364.4 * jirehSpeed) / 100}
+            class="text-green-500 transition-all duration-1000 ease-out"
+            stroke-linecap="round"
+          />
+        </svg>
+        <div class="absolute inset-0 flex flex-col items-center justify-center">
+          <span class="text-3xl font-bold text-green-500">{jirehSpeed}</span>
+          <span class="text-[10px] uppercase tracking-wider text-zinc-400 font-semibold">PageSpeed</span>
+        </div>
+      </div>
+      <div class="mt-4">
+        <div class="flex items-center gap-1 text-violet-600 font-bold mb-1">
+          <Zap size={16} />
+          <span>Jireh Solutions</span>
+        </div>
+        <p class="text-sm text-zinc-600">Carga en &lt;1s</p>
+      </div>
+    </div>
+
+    <div class="hidden md:block h-20 w-px bg-zinc-200"></div>
+
+    <!-- Traditional Speed -->
+    <div class="flex flex-col items-center text-center opacity-60">
+      <div class="relative w-32 h-32 flex items-center justify-center">
+        <svg class="w-full h-full transform -rotate-90">
+          <circle
+            cx="64"
+            cy="64"
+            r="58"
+            stroke="currentColor"
+            stroke-width="8"
+            fill="transparent"
+            class="text-zinc-100"
+          />
+          <circle
+            cx="64"
+            cy="64"
+            r="58"
+            stroke="currentColor"
+            stroke-width="8"
+            fill="transparent"
+            stroke-dasharray="364.4"
+            stroke-dashoffset={364.4 - (364.4 * traditionalSpeed) / 100}
+            class="text-orange-500"
+            stroke-linecap="round"
+          />
+        </svg>
+        <div class="absolute inset-0 flex flex-col items-center justify-center">
+          <span class="text-3xl font-bold text-orange-500">{traditionalSpeed}</span>
+          <span class="text-[10px] uppercase tracking-wider text-zinc-400 font-semibold">PageSpeed</span>
+        </div>
+      </div>
+      <div class="mt-4">
+        <div class="flex items-center gap-1 text-red-500 font-bold mb-1">
+          <AlertTriangle size={16} />
+          <span>Web Tradicional</span>
+        </div>
+        <p class="text-sm text-zinc-600">Carga en 4.5s+</p>
+      </div>
+    </div>
+  </div>
+  
+  <div class="mt-8 bg-white p-4 rounded-xl border border-zinc-100 text-sm text-zinc-600 italic text-center">
+    "Cada segundo de retraso reduce tu conversión en un 20%. No dejes que una web lenta mate tu ROI."
+  </div>
+</div>

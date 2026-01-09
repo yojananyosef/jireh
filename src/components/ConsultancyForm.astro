@@ -1,0 +1,33 @@
+---
+import { MessageCircle, ArrowRight } from 'lucide-astro';
+
+interface Props {
+  variant?: 'primary' | 'outline';
+  text?: string;
+}
+
+const { variant = 'primary', text = "Solicitar Auditoría Técnica Gratuita" } = Astro.props;
+
+const whatsappMessage = encodeURIComponent("Hola Jireh Solutions, mi web actual no está convirtiendo. Quiero una auditoría de mi ecosistema digital.");
+const whatsappUrl = `https://wa.me/5491123456789?text=${whatsappMessage}`; // Example number, adjust as needed
+---
+
+<div class="flex flex-col items-center gap-4">
+  <a
+    href={whatsappUrl}
+    target="_blank"
+    class={`
+      inline-flex items-center gap-3 px-8 py-4 rounded-full font-bold text-lg transition-all transform hover:scale-105 active:scale-95 shadow-xl
+      ${variant === 'primary' 
+        ? 'bg-violet-600 text-white hover:bg-violet-700 shadow-violet-500/20' 
+        : 'bg-white text-black border-2 border-zinc-900 hover:bg-zinc-50 shadow-zinc-200'}
+    `}
+  >
+    <MessageCircle size={24} />
+    {text}
+    <ArrowRight size={20} class="ml-2" />
+  </a>
+  <p class="text-xs text-zinc-500 font-medium uppercase tracking-widest">
+    Respuesta en menos de 15 minutos • Sin compromisos
+  </p>
+</div>
